@@ -1,5 +1,9 @@
 # Agent Instructions
 
+Work in small steps: one commit per step forward. If adding quotes and images to
+some slides, for instance, add quotes, commit, then add images, commit, and so
+on. This will make it easier to track changes and revert if necessary.
+
 Always work on the trunk branch, whether it is called `main` or `master`
 
 Write scripts in the `bin` directory, and make sure they are executable, for any
