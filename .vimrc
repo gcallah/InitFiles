@@ -53,16 +53,12 @@ let g:copilot_node_command = '/Users/gcallah/.nvm/versions/node/v26.1.0/bin/node
 let g:copilot_no_maps = 1
 " Map Ctrl+A to accept the Copilot suggestion
 imap <silent><script><expr> <C-A> copilot#Accept("\<CR>")
-
+" Disable Copilot on Vim startup
+autocmd VimEnter * Copilot disable
 
 autocmd BufRead,BufNewFile *.ptml set filetype=html
 autocmd BufRead,BufNewFile *.md set filetype=markdown
 autocmd BufRead,BufNewFile *.jsx set filetype=javascript
-
-" comment out blocks of Python:
-command -range=% I :<line1>,<line2>s/\([A-Za-z]\)/# \1/
-" put back blocks of Python:
-command -range=% U :<line1>,<line2>s/# //
 
 set number
 set history=50

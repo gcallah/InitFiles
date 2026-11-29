@@ -31,3 +31,7 @@ map <F5> odef __init__(self, ):2hi
 " python main setup
 map <F8> odef main():    passif __name__ == '__main__':    main()
 
+" comment out blocks of Python:
+command -range=% I :<line1>,<line2>s/\([A-Za-z]\)/# \1/
+" put back blocks of Python:
+command -range=% U :<line1>,<line2>s/# //
