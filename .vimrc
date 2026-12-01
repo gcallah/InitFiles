@@ -69,11 +69,15 @@ set autoindent
 set fileformat=unix
 set showcmd
 set backup
-" keep ~ backups out of working directories (// = full-path names)
-if !isdirectory(expand('~/.vim/backup'))
-  call mkdir(expand('~/.vim/backup'), 'p')
-endif
+" keep ~ backups and swap files out of working directories
+" (// = name them by full path, so same-named files don't collide)
+for s:d in ['backup', 'swap']
+  if !isdirectory(expand('~/.vim/' . s:d))
+    call mkdir(expand('~/.vim/' . s:d), 'p')
+  endif
+endfor
 set backupdir=~/.vim/backup//
+set directory=~/.vim/swap//
 set noshowmatch
 set nohlsearch
 set scrolloff=8
