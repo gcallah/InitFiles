@@ -4,8 +4,6 @@ set textwidth=80
 
 " Fold on # and ## headings. A ### heading gets its own fold only
 " when it is not inside a ## section, so one zo opens a whole scene.
-" (Replaces vim-markdown's folding, which also treats the blank line
-" before a --- rule as a heading and adds a stray fold.)
 function! MWFold(lnum)
   let h = len(matchstr(getline(a:lnum), '^#\+\ze\s'))
   if h == 0 || h > 3
