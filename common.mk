@@ -12,6 +12,10 @@
 %.md: %.docx
 	pandoc -o $@ -f docx -t markdown $*.docx
 
+# Branch `make github` pushes to. A makefile can set its own before or after
+# the include (e.g. GIT_BRANCH = main), or on the command line.
+GIT_BRANCH ?= master
+
 github:
 	-git commit -a
-	git push origin master
+	git push origin $(GIT_BRANCH)
