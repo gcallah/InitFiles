@@ -37,3 +37,10 @@ general shape (the right types, sizes and directions of change), not
 exact values, tight thresholds or the details of one random run. A
 failing test should mean a real bug. Tighten a test later, when bugs
 show that the general version lets too much through.
+
+Never put spaces in file or folder names, including generated ones. Use
+CamelCase, hyphens or underscores instead (`VandeWall02.docx`, not
+`Van de Wall-Chap 2.docx`).
+
+When numbering files, zero-pad the numbers so that they sort properly in
+`ls` (`Smith01.docx`, `Smith02.docx`, ..., `Smith10.docx`).
