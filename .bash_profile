@@ -7,7 +7,6 @@ set editing-mode vi
 export EDITOR=vim
 
 export TDEVOPS_DIR="$HOME/TandonDevOps"
-export INDRA_HOME="$TDEVOPS_DIR/IndraABM"
 
 export CLASS_DIR="$HOME/Classes"
 
@@ -18,6 +17,7 @@ export BACKENDCORE_HOME="$BUS_DIR/BackEndCore"
 export MFC_HOME="$BUS_DIR/mfc"
 
 export GDIR="$HOME/GitProjects"
+export INDRA_HOME="$GDIR/indras_net"
 
 export INI_HOME=$GDIR/InitFiles
 
