@@ -30,3 +30,10 @@ place they are defined as constants. This will make it easier to change them
 later if needed.
 
 Wrap lines in code and markdown files at 79 characters.
+
+Test very generally at first, and avoid false positives. A first test
+should check that the code runs and that its results have the right
+general shape (the right types, sizes and directions of change), not
+exact values, tight thresholds or the details of one random run. A
+failing test should mean a real bug. Tighten a test later, when bugs
+show that the general version lets too much through.
