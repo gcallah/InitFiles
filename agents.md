@@ -14,6 +14,9 @@ When writing scripts, follow best practices for readability and maintainability.
 Use clear variable names, add comments where necessary, and structure your code
 logically.
 
+Functions should not exceed 20 lines except in very exceptional cases. Break a
+longer function into smaller, well-named ones.
+
 Markdown files containing the text '[*image*] indicate where to place an image.
 First search the `graphics` folder for an image with a similar name. If nothing
 is found there, then search the Internet for a suitable image. If you find an
