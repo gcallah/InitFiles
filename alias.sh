@@ -6,11 +6,11 @@ tadd() {
     git add $1
 }
 
+export TECH_DIR=~/TechProjects
+export MIX_DIR=$TECH_DIR/DataMixMaster
 export API_SERVER=$MIX_DIR/api_server
-export BCOR_CODE_DIR=$BCOR_DIR/backendcore
-export BCOR_DIR=$BUS_DIR/BackEndCore
+export BCOR_DIR=$TECH_DIR/BackEndCore
 export CLASS_DIR=$HOME/Classes
-export MIX_DIR=$BUS_DIR/APIMixMaster
 export STUDENT_DIR=$HOME/StudentProjects
 export WRITING_DIR=$HOME/Writing
 export MISC_DIR=$WRITING_DIR/MiscWriting
@@ -25,11 +25,11 @@ alias aql="cd $MIX_DIR/aql"
 alias atempl="cd $API_SERVER/apis/templates"
 alias auth="cd $WRITING_DIR/AuthorityAndRebellion"
 alias bcor="cd $BCOR_DIR; . ./act.sh"
-alias bcom="cd $BCOR_CODE_DIR/common"
-alias bdat="cd $BCOR_CODE_DIR/data"
+alias bcom="cd $BCOR_DIR/common"
+alias bdat="cd $BCOR_DIR/data"
 alias book="cd $WRITING_DIR/BookReviews"
-alias bsec="cd $BCOR_CODE_DIR/security"
-alias busr="cd $BCOR_CODE_DIR/users"
+alias bsec="cd $BCOR_DIR/security"
+alias busr="cd $BCOR_DIR/users"
 alias cls="cd $CLASS_DIR"
 alias cm="unset LOCAL_MONGO"
 alias cor="cd $GDIR/SunsCorona"
@@ -42,6 +42,7 @@ alias eco="cd $WRITING_DIR/Economics"
 alias emp="cd $MISC_DIR/Empire"
 alias emu="cd $HOME/GitProjects/Emu86; . ./act.sh"
 alias etl="cd $MIX_DIR/ETL"
+alias fay="cd $WRITING_DIR/fayit; . ./act.sh"
 alias ff="ff.sh"
 alias fin="cd $BUS_DIR/FinsightIndex; . ./act.sh"
 alias gca="cd $GDIR/gcallah.github.io"
@@ -55,7 +56,7 @@ alias how="cd $GDIR/HowTo"
 alias idea="cd $CLASS_DIR/TheIdeaOfJustice"
 alias ind="cd $GDIR/indras_net"
 alias ini="cd $INI_HOME"
-alias jrnl="cd $BUS_DIR/journal; . ./act.sh"
+alias jrnl="cd $TECH_DIR/journal; . ./act.sh"
 alias just="cd $WRITING_DIR/JustifyingTheState"
 alias lm="export LOCAL_MONGO=1"
 alias loc="echo $LOCAL_MONGO"
